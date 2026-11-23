@@ -1,0 +1,43 @@
+body{
+    background-color: #222;
+    color: white;
+    text-transform: uppercase;
+    font-size: 2rem;
+
+}
+div{
+    background-color: lime;
+    display: block;
+    /* zamienia elementy liniowe na blokowe */
+}
+p{
+    background-color: gold;
+    /* elementam blokowym mozna zmieniac wymiary */
+    width: 200px;
+    height: 100px;
+    display: inline-block;
+    /* elementy  dalej pozostaja blokowe, ale ukladaja sie liniowo */
+}
+h1{
+    background-color: blue;
+    display: inline;
+    /* element blokowy zamieniony na liniowy */
+    /* width: 300px ; 
+    elementom liniowym nie mozemu zmieniac wymiarow*/
+    padding: 30px;
+    margin: 30px;
+    /* dla elementow liniowych nie mozemy zmieniac pionowych marginesow zewnetrznych */
+}
+a{
+    display: none;
+}
+span{
+    display: block;
+    background-color: blueviolet;
+    height: 250px;
+}
+img{
+    width: 50%;
+    /* img jest jedynym elementem liniowym ktoremu mozemy zmieniac wymiary */
+    margin: 20px;
+}

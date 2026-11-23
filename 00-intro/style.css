@@ -1,0 +1,27 @@
+/* REGUŁY */
+body{
+    background-color: beige;
+}
+h1{
+    color: crimson;
+    background-color: lightpink;
+}
+h2{
+    color: lime;
+}
+
+h1, h2{
+    background-color: lightgrey;
+}
+/* ID & CLASS */
+#p2{
+    color: orangered;
+}
+.wazne{
+    color: deepskyblue;
+}
+/* SPECYFICZNOŚĆ CSS
+    Peiorytety w kolejnosci
+        1. id
+        2. class
+        3. znacznik */

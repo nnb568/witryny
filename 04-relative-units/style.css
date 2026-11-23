@@ -1,0 +1,42 @@
+body{
+    background-color: #333;
+    color: #fff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    /* domyslny rozmiar tekstu na stronie to 16px */
+}
+#box{
+    /* Jednostki wzgledne odnoszace sie do obszaru widoku strony
+    -vh (viewport height
+    -vw (viewport width) */
+    background-color: lime;
+    width: 70vw;     /* 70% viewport*/
+    height: 70vh;
+}
+#box-inside{
+    background-color: coral;
+    /* width: 300px;
+    height: 300px;
+*/    
+/* 
+Jednostki wzgledne procentowe odnosza sie do rodzica
+*/
+width: 70%;
+height: 70%;
+}
+p{
+    /* jednostka wzgledna em odnosi sie do rodzica i podajemy ja w postaci wspolczynika */
+    font-size: 2rem; /* 2*16px */
+    font-size: 2em; /* 2*20px */
+}
+#top{
+    background-color: gray;
+    font-size: 50px; /* 100px bo 2em*50*/
+}
+#bottom{
+    background-color: lightblue;
+    font-size: 50%; /*20px / 50% / 2em/*/
+}
+#first{
+    font-size: 1.5rem ;
+}

@@ -1,0 +1,29 @@
+body{
+    background-color: #222;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2em;
+}
+div{
+    background-color: royalblue;
+    width: 400px;
+    height: 100px;
+    margin: 20px;
+}
+#square1{
+    overflow: hidden;
+    /* trećś zostanie ukryta */
+
+}
+#square2{
+    overflow: auto;
+    /* pojawiaja sie suwaki ale tylko w tym wymiarze w ktorym sa potrzebne */
+}
+#square3{
+    overflow: scroll;
+    /* pohawia sie suwaki nawet gdy sa niepotrzebne  */
+}
+#square4{
+    overflow: visible;
+    /* wartosc domyslna */
+}

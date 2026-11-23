@@ -1,0 +1,40 @@
+body{
+    background-color: rgb(255,203,143);
+}
+div{
+    background-color: #00ac17;
+}
+p{
+    color: rgb(187, 1, 1);
+    background-color: #f8f400;
+}
+/*blockquote{
+    background-color: teal;
+} nie widać bo p jest w srodku */
+ #p1{
+    background-color: rgb(0, 255, 255,0.33);
+ }
+ #p2{
+    background-color: hsla(0, 47%, 34%, 0.61);
+ }
+/* hue-odcien(kolor) - kat na okregu barw
+saturation -nasycenie
+lightness jasnosc */
+.header{
+    background-color: #945278b4;/*hex z przezroczystoscia*/
+}
+abbr{
+    background-color: rgb(12, 159, 228);
+    opacity: 0.7;
+    color: #ff00bf;
+}
+#format-text{
+    background-color: #123456;
+    opacity: 0.7;
+    /* opacity wartosci
+    o - przezroczysty 
+    1 nieprzesroczysty */
+}
+#pQuote{
+    color: #bbb;
+}

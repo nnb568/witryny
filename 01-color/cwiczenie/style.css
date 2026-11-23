@@ -1,0 +1,28 @@
+body{
+    background-color: rgba(145, 145, 145, 0.63);
+}
+#p1{
+    background-color: tomato;
+    color: green;
+}
+#p2{
+    background-color: #ffa500;
+    color: rgba(220, 220, 220, 0.664);
+}
+#p3{
+    background-color: rgb(30, 144, 255);
+    color: #556d8141;
+}
+#p4{
+    background-color: hsl(147, 50%, 47%);
+    color: rgba(7, 116, 212, 0.326);
+}
+#p5{
+    background-color: rgba(110, 102, 102, 0.452);
+}
+#p6{
+    background-color: lab(45.34% 36.05 -57.78);
+}
+#p7{
+    background-color: oklab(76.189% 0.1565 -0.1009);
+}

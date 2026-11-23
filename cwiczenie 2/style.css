@@ -1,0 +1,29 @@
+h1{
+    color: #0088dd;
+    font-family: Georgia, Times, serif;
+    text-shadow: 2px 2px 3px #666666;
+    font-size: 250%;
+}
+h3{
+    font-family: 'Gill Sans', Arial, sans-serif;
+    font-size: 90%;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #0088dd;
+}
+p{
+    font-family: Arial, Verdana, sans-serif;
+    line-height: 1.4em;
+    color: #665544;
+}
+span{
+    font-weight: bold;
+}
+#author{
+    font-style: italic;
+    text-align: right;
+}
+a{
+    color: #0088dd;
+    text-decoration: none;
+}

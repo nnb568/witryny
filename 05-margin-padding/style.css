@@ -1,0 +1,78 @@
+/* dla wszystkich selektorow  */
+*{
+    /* ustawienie pelnej kontroli - resetowanie domyslnych styli  */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* wlicza border i padding do wielkosci elementu*/
+}
+body{
+    background-color: #222;
+    color: #fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+div{
+    background-color: rebeccapurple;
+    width: 300px;
+    height: 300px;
+    text-transform: uppercase;
+    text-align: center;
+}
+#one{
+    margin: 20px;
+    /* margin pionowo nie fubluje sie, natomiast w poziomie juz tak  */
+}
+two{
+    /* margin i padding to shorthand, czyli skrot wllasciwosci */
+    margin-top: 20px;
+    margin-right: 10px;
+    margin-bottom: 30px;
+    margin-left: 50px;
+}
+#p1{
+    padding:20%;
+}
+#p2{
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-bottom: 10px;
+    padding-right: 25px;
+}
+/* skrocone formy */
+#three{
+    margin: 30px 50px 30px 50px;
+    /* forma skrocona korzysta z medotody zegara - zaczyna na top i konczy na left */
+    margin: 30px 50px;
+    /* powyszy zapis mozemy jeszzcze skrocic - wtedy pierwsza wartosc formatuje marginesy pionowe (top i bottom), a druga poziome (right i left) */
+}
+#p3{
+    padding: 8px 20px 16px 40px;
+}
+#four{
+    margin: 50px 20px 30px ;
+    /* mozemy skorzystac tez z 3 wartosci top right+left bottom */
+}
+#p4{
+    padding: 25px 15px 35px;
+}
+/* w 5 elemencie nadaj forma rozpisana, a w 6 dowolna skrocona*/
+#five{
+    padding-top: 10px;
+    padding-bottom: 15px;
+    padding-right: 20px;
+    padding-left: 25px;
+}
+#p5{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    margin-right: 20px;
+    margin-left: 25px;
+}
+#six{
+        padding: 10px 15px 20px 25px ;
+
+}
+#p6{
+        margin: 10px 15px 20px 25px ;
+
+}
