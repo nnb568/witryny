@@ -1,0 +1,46 @@
+*{
+    font-family: Garamond, serif;
+}
+header{
+    /* gradient liniowy */
+    background-color: #97b498;
+    color: white;
+    text-align: center;
+    padding: 5px;
+
+}
+aside{
+    background-color: #c8e6c9;
+    color: #005;
+    width: 40%;
+    height: 600px;
+    float: left;
+}
+main{
+    color: #005;
+    width: 60%;
+    height: 600px;
+    overflow: scroll;
+
+}
+footer{
+    /* gradient */
+    background-color: #97b498;
+    color: white;
+    padding: 12px;
+    clear: both;
+}
+video{
+    width: 100%;
+}
+form{
+    padding: 10px 50px;
+}
+button{
+    background-color: #97b498;
+    color: white;
+}
+button:hover{
+    background-color: #97b498;
+    color: white;
+}
