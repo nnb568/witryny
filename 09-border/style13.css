@@ -63,3 +63,22 @@ h2{
 #border3{
     border: yellow dashed 10px;
 }
+#border-radius1{
+    border: 10px ridge lightseagreen;
+    border-radius: 10%;
+}
+#border-radius2{
+    border: 3px dashed cornflowerblue ;
+    border-top-left-radius: 20%;
+    border-top-right-radius: 70%;
+    border-bottom-right-radius: 30%;
+    border-bottom-left-radius: 50%;
+/* 
+kolejność: lewy górny, prawy górny, prawy dolny, lewy dolny
+border-radius: 20% 70% 30% 50%; 
+*/
+}
+#border-radius3{
+    border: 5px  red dotted;
+    border-radius: 50%;
+}
