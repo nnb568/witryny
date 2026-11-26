@@ -1,0 +1,21 @@
+*{
+    font-family: Verdana;
+    text-align: center;
+}
+header{
+    background-color: darkgreen;
+    color: white;
+    padding: 5px;
+
+}
+aside{
+    background-color: palegreen;
+    width: 30%;
+    height: 500px;
+}
+main{
+    background-color: honeydew;
+    width: 70%;
+    height: 500px;
+    padding-top: 100px;
+}
