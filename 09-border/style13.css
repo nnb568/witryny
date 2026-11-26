@@ -61,5 +61,5 @@ h2{
     border: solid rebeccapurple 20px;
 }
 #border3{
-    border: yellow;
+    border: yellow dashed 10px;
 }
