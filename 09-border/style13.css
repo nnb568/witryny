@@ -1,0 +1,59 @@
+body{
+    background-color: #222;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+div{
+    width: 200px;
+    height: 200px;
+    background-color: lightgray;
+    margin: 20px;
+    float: left;
+}
+h2{
+    clear: both;
+}
+#border-width{
+    border-color: lightskyblue;
+    border-style: solid;
+    border-top-width: 10px;
+    border-right-width: 5px;
+    border-bottom-width: 15px;
+    border-left-width: 25px;
+}
+#border-width-short{
+    border-color: green;
+    border-style: solid;
+    border-width: 10px 5px;
+}
+#border-style{
+    border-color: darkred;
+    border-width: 20px;
+    border-top-style: dashed;
+    border-right-style: dotted;
+    border-bottom-style: ridge;
+    border-left-style: none;
+}
+#border-style-short{
+    border-width: 10px;
+    border-color: lime;
+    border-style: dashed dotted solid groove;
+}
+#border-color1{
+    border-width: 15px;
+    border-style: groove;
+    border-top-color: lightblue;
+    border-right-color: aqua;
+    border-bottom-color: cornflowerblue;
+    border-left-color: blue;
+}
+#border-color2{
+    border-style: ridge;
+    border-width: 20px;
+    border-color: white pink  magenta red;
+}
+#border-color3{
+    border-style: double;
+    border-width: 10px;
+    border-color: green lime;
+}
