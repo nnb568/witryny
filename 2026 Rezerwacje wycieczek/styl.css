@@ -6,4 +6,27 @@ body{
     text-align: center;
     padding: 1px;
     border-radius: 15px;
+
+}
+nav{
+    width: 90%;
+    text-align: center;
+}
+section{
+    width: 45%;
+    height: 640px;
+}
+aside{
+    width: 10%;
+    height: 700;
+    overflow: hidden;
+}
+aside > img{
+    width: 100%;
+
+}
+span{
+    font-size: 200%;
+    cursor: pointer;
+    
 }
