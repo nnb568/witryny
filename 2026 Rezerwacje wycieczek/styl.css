@@ -1,0 +1,9 @@
+*{
+    font-family: 'Bookman Old Style';
+}
+body{
+    background-color: skyblue;
+    text-align: center;
+    padding: 1px;
+    border-radius: 15px;
+}
