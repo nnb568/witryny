@@ -1,0 +1,30 @@
+body{
+    background-color: #222;
+    font-size: 30px;
+}
+div{
+    height: 40vh;
+    background-color: gray;
+    margin-bottom: 10px;
+
+}
+/* kolor tła */
+.color{
+    background-color: lightgreen;
+}
+/* Obraz tła */
+.image{
+    background-image: url(wallpapers/kot.png), url(wallpapers/tapeta.jpg);
+    /* 
+    - url() - nalezy podac sciezke wzgledna do pliku
+    - mozna podac kilka zrodel po przecinku, pierwsze zrodlo jest na wierzchu
+    - none - wartosc domyslna
+    - mozna nadawac takze gradient 
+    */
+}
+/* powtarzanie obrazy */
+.repeat{
+    height: 80vh;
+    background-color: violet;
+    background-image: url(wallpapers/kwiat.png);
+}
