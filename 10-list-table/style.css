@@ -1,4 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
-*{
+body{
   font-family: "Bitcount Grid Double", system-ui;
+    background-color: #222;
+    color: white;
+}   
+ol{
+    list-style-type: upper-roman;
+
+    /* lista uporzadkowana
+    - decimal -wartosc domyslna - liczby arabskie 
+    - decimal-leading-zero - cyfry arabskie z poprzedzajacym zerem
+    - lower-alpha / upper-alpha - male i duze litery 
+    - lower-roman / upper-roman - male i duze liczby rzymskie
+    lower-greek / upper-greek - male i duze litery greckie  */
+}
+ul{
+    list-style-type: square;
 }
