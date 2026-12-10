@@ -27,4 +27,39 @@ div{
     height: 80vh;
     background-color: violet;
     background-image: url(wallpapers/kwiat.png);
+    background-repeat: repeat;
+    /* 
+    repeat - wartosc domyslna - powtarza sie gora-dol
+    repeat-y - tylko w pionie
+    repeat-x - tylko w poziomie
+    no-repeat - bez powtorzen 
+    */
+}
+/* pozycja obrazu */
+.position{
+    background-image: url(wallpapers/kwiat.png);
+    background-repeat: no-repeat;
+    background-color: transparent;
+    background-position: center;
+    /* 
+    - wartosci predefionowane: left, right, center, top, bottom
+    - wartosci liczbowe (jednostki)
+    */
+}
+/* Rozmiar obrazku */
+.size{
+    background-image: url(wallpapers/kot.png);
+    background-color: lightskyblue;
+    background-size: cover;
+    /* 
+    auto - wartosc domyslna
+    contain - skaluje ovraz tak, zeby byl calkowicie widoczny (nieuciety)
+    cover - skaluje obraz tak, aby wypelnial caly element bez powtarzania
+    */
+}
+/* Skrolowanie obrazu tła */
+.attachment{
+    overflow: auto;
+    background-image: url(wallpapers/tapeta.jpg);
+    background-size: cover;
 }
