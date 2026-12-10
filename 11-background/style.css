@@ -62,4 +62,42 @@ div{
     overflow: auto;
     background-image: url(wallpapers/tapeta.jpg);
     background-size: cover;
+    background-attachment:local;
+    /* 
+    scroll - wattosc domyslna - tlo przewija sie razem ze strona (statyczne)
+    fixed - tlo przytwierdzone do okna przegladarki, jest nieruchome wzgledem strony (efekt PARALAXY)
+    local - tlo w bloku przewija sie razem z tekstem 
+    */
+}
+/* Gradienty */
+.linear-gradient{
+    background: linear-gradient(to left, crimson, violet, orange );
+    /* 
+    - na początku funkcji mozemy zmienic kierunek gradientu np. to right bottom, 120deg
+    */
+}
+.radial-gradient{
+    background: radial-gradient(circle, blue,aqua, dodgerblue, blue);
+    /* 
+    elipse 0 domyslny ksztalt elipsy 
+    circle - kolo
+    */
+}
+.conic-gradient{
+    background: conic-gradient(lime, green, greenyellow);
+}
+.clip{
+    border: 20px dotted purple;
+    background: linear-gradient(coral, red, pink, purple);
+    font-size: 1.5em;
+    text-align: center;
+    background-clip: text;
+    /* padding: 30px; */
+    color: transparent;
+    /* 
+    border-box - wartosc domyslna - krozciaga tlo pod ramke
+    padding-box - tlo jest widoczne do krawedzi ramki , nie wchodzi pod nia 
+    content-box - tło pojawia sie tylko pod trescia; mozna dodac dodatkowy padding
+    text - tekst w kolorze tla; kolor czcionki musi byc zmienionuy na przezroczysty
+    */
 }
