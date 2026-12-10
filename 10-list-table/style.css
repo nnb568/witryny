@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
 body{
   font-family: "Bitcount Grid Double", system-ui;
-    background-color: #777;
+    background-color: #333;
     color: white;
 }   
 ol{
@@ -35,4 +35,18 @@ inside - punktor nalezy do wartosci li
 }
 #olTable{
     list-style-image: url('Arch+Linux-1324888695269118958_24px.png');
+}
+td{
+    border: 2px solid royalblue;
+}
+#table1{
+    empty-cells: hide;
+    /* 
+    show - wartosc domyslna -pusta komorka widoczna
+    hide - pusta komorka ukryta
+     */
+     border-spacing: 30px 5px;  /*poziom pion*/
+     border-collapse: collapse;
+     /* separate - wartosc domyslna - obramowanie odzielone od siebie
+     collapse - powoduje polaczenie (nalozenie) obramowania, czyli obramowanie zostaje scalone  */
 }
