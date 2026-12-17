@@ -119,3 +119,19 @@ body{
     height: 200px;
     
 }
+#s-113:hover{
+    position:relative
+}
+#s-113:hover::after{
+    content:"";
+    background-image:  url(sale/113.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display:block;
+    position: absolute;
+    left: 0px;
+    top: 100%; 
+    width: 200px; 
+    height: 200px;
+    
+}
