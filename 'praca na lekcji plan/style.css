@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+
+header{
+    font-family: "Tiny5 Duo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: italic;
+  font-variation-settings:
+    "wdth" 200,
+    "BLED" 100,
+    "JITT" 0,
+    "ROND" 0;
+    font-size: 5em;
+    text-align: center;
+    
+}
+table{
+    border-collapse: collapse;
+
+}
+td, th{
+    border: 2px white dotted;
+    padding: 10px;
+}
+body{
+    background-image: url(space_stars_starry_sky_165173_3840x2160.jpg);
+    color: white;
+}
+
+
+
+
+
+
+#s-115:hover{
+    position:relative
+}
+#s-115:hover::after{
+    content:"";
+    background-image:  url(sale/115.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display:block;
+    position: absolute;
+    left: 0px;
+    top: 100%; 
+    width: 200px; 
+    height: 200px;
+    
+}
+#s-K3:hover{
+    position:relative
+}
+#s-K3:hover::after{
+    content:"";
+    background-image:  url(sale/K3.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display:block;
+    position: absolute;
+    left: 0px;
+    top: 100%; 
+    width: 200px; 
+    height: 200px;
+    
+}
