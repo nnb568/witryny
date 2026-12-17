@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100&display=swap');
 
 header{
     font-family: "Tiny5 Duo", sans-serif;
@@ -16,7 +17,7 @@ header{
 }
 table{
     border-collapse: collapse;
-
+    margin: auto;
 }
 td, th{
     border: 2px white dotted;
@@ -25,6 +26,10 @@ td, th{
 body{
     background-image: url(space_stars_starry_sky_165173_3840x2160.jpg);
     color: white;
+      font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
 }
 
 
@@ -32,6 +37,22 @@ body{
 
 
 
+#CKZ:hover{
+    position:relative
+}
+#CKZ:hover::after{
+    content:"";
+    background-image:  url(unnamed.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display:block;
+    position: absolute;
+    left: 0px;
+    top: 100%; 
+    width: 200px; 
+    height: 200px;
+    
+}
 #s-115:hover{
     position:relative
 }
@@ -54,6 +75,40 @@ body{
 #s-K3:hover::after{
     content:"";
     background-image:  url(sale/K3.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display:block;
+    position: absolute;
+    left: 0px;
+    top: 100%; 
+    width: 200px; 
+    height: 200px;
+    
+}
+
+#s-129:hover{
+    position:relative
+}
+#s-129:hover::after{
+    content:"";
+    background-image:  url(sale/129.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display:block;
+    position: absolute;
+    left: 0px;
+    top: 100%; 
+    width: 200px; 
+    height: 200px;
+    
+}
+
+#s-120:hover{
+    position:relative
+}
+#s-120:hover::after{
+    content:"";
+    background-image:  url(sale/120.png);
     background-size: contain;
     background-repeat: no-repeat;
     display:block;
